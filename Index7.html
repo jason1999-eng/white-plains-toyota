@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>White Plains Toyota Dealership</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f8f8;
+      color: #333;
+    }
+    header {
+      background-color: #c8102e; /* Toyota Red */
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #222;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+    .car-card {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      max-width: 700px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .car-card img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    button {
+      padding: 12px 24px;
+      margin-top: 20px;
+      font-size: 16px;
+      background-color: #c8102e;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #a60d24;
+    }
+    footer {
+      background-color: #222;
+      color: #bbb;
+      padding: 15px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>White Plains Toyota</h1>
+    <p>Your Trusted Toyota Dealership in White Plains, NY</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#showroom">Showroom</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Our Dealership</h2>
+    <p>Welcome to White Plains Toyota! We’re dedicated to helping you find the perfect Toyota vehicle. 
+    Explore our showroom and schedule a test drive today.</p>
+  </section>
+
+  <!-- Showroom -->
+  <section id="showroom">
+    <div class="car-card">
+      <h2>🚗 Toyota Corolla LE</h2>
+      <img src="https://www.toyota.com/imgix/content/dam/toyota/jellies/max/2024/corolla/le/1855/1f7/1.png?fm=png&bg=white&w=768&h=437&q=90" 
+           alt="Toyota Corolla LE">
+      <p>The Toyota Corolla LE is known for its reliability, efficiency, and style. 
+      With advanced safety features and a comfortable interior, it’s the perfect choice for drivers in White Plains.</p>
+      <button onclick="scheduleTestDrive()">Schedule a Test Drive</button>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: sales@whiteplainstoyota.com</p>
+    <p>Phone: (914) 555-1234</p>
+    <p>Address: 123 Main Street, White Plains, NY</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 White Plains Toyota | All Rights Reserved</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function scheduleTestDrive() {
+      alert("✅ Thank you! A representative will contact you to schedule your Toyota Corolla LE test drive.");
+    }
+  </script>
+
+</body>
+</html>
